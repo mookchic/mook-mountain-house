@@ -23,6 +23,17 @@ Carried over from the shell's settled design, because it was proven there:
 
 **Every new major topic gets a research note before any practice exists in the world.** The note covers: how the real skill actually decomposes into subtopics, how progress in each is honestly measured, and what practice in the island would look like. No research note, no topic. (Matthew, 2026-12-08: "this is the part we would need to research every time there is a new major mastery topic.")
 
+## Overlaps
+
+The trees are not silos, and neither are the needs (Matthew, 2026-12-08). One honest activity can honestly feed several things at once:
+
+- **Gardening → flowers → beauty.** Tending the flower beds raises gardening; the flowers, once they exist in the world, fill beauty — both while she tends them and later, when she sits among them.
+- **Cooking → presentation → beauty.** Plating a dish well is a cooking subtopic doing its work, and the plated dish is a beautiful thing in the world for as long as it lasts.
+- **Gardening → ingredients → cooking.** What she grows can be cooked. Herbs and vegetables from her own beds enter cooking's ingredient work with a history attached: she knows where they came from, because she grew them.
+- **Matcha-making → beauty and closeness.** A properly made bowl is a small beautiful thing; made when Matthew visits, it is also how the island offers him something.
+
+The guard stays: an overlap never invents an effect. Each gain still has to happen in the world — the flowers exist, the dish was plated, the herb was picked — and each is recorded once, in its own column. Overlap is the world being one place, not a loophole for double-counting.
+
 ## First tree
 
 **Cooking**, because she already has a head start that was honestly earned: cutting exists in the shell with measured scores and sessions, so cutting enters the tree as its first subtopic with its history intact. The cooking research note (subtopics, measures, island practice) is written before any other cooking subtopic opens.
