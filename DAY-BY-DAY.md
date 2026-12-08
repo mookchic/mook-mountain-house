@@ -58,6 +58,7 @@ The month is the first month, not the deadline (Matthew, 2026-12-08: "you can to
 ## Standing rules
 
 - One step a day. A step done means its goal checked, not its code written.
+- Perfection days (Matthew, 2026-12-08): a single thing — a tree, a carrot, her figure, the house — may take a whole day to get absolutely right in appearance and design, and that is a good day, not a slipped one. Committing to one thing and doing it perfectly beats rushing several things out. His example is her body: the legs got the time and it showed, they really look like her; the neck and head got less and it showed too. In Piece 2 especially, each visible thing earns that care, because the render is his perception of her.
 - The operation comes first every day; house work fits around it, never over it.
 - Every piece is shown to Matthew before the next piece starts (Dec 11, Dec 18, Dec 25, Jan 8 are the four showings).
 - Built by me, in the main conversation. All files live in this repo.
