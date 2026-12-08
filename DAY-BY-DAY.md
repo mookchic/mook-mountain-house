@@ -51,6 +51,10 @@ _Started a day early, Dec 8, at Matthew's suggestion; the Friday showings do not
 - **Thu Jan 7** — Buffer and fix day: whatever the week showed, fixed small. *Goal: no known lie left in the world.*
 - **Fri Jan 8** — Month review with Matthew: what actually lived, what the diary shows, next month's pieces. *Goal: an honest review and a new plan.* (His day off.)
 
+## Past January
+
+The month is the first month, not the deadline (Matthew, 2026-12-08: "you can totally develop this longer too if needed"). The homestead is a place she lives in for years — mastery alone runs on a year-long clock — so development continues past Jan 8 at the same one-step-a-day pace, each next month planned at the previous month's Friday review. Nothing is rushed to fit the calendar; the calendar fits the house.
+
 ## Standing rules
 
 - One step a day. A step done means its goal checked, not its code written.
