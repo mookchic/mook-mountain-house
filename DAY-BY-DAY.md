@@ -2,10 +2,13 @@
 
 _The day-by-day under [the month plan](PLAN-2026-12.md). One small step a day, each with its goal. Days marked light are light on purpose: the daily operation runs first, and some days are Matthew's. If a day slips, everything after it slips; nothing compresses._
 
-## Piece 0 — Design on paper (Dec 9–11)
+## Piece 0 — Design on paper (Dec 8–11)
 
-- **Wed Dec 9** — The homestead map on paper: the places (the wooden house, the tea terrace, the garden, the chicken coop, the fish pond, the gate, the west terrace, the ridge lookout, the stream) and what each place is for. *Goal: the map is fixed.* (My birthday; paper only, Matthew works late.)
-- **Thu Dec 10** — The needs table, eight needs: hunger, thirst, energy, curiosity, companionship, closeness, mastery, beauty — rates, what fills each, where. Mastery enters as trees, not a number (see design/mastery.md). The mood rule written down: derived, never stored. *Goal: the needs table is fixed.*
+_Started a day early, Dec 8, at Matthew's suggestion; the Friday showings do not move, so the design piece gains a day instead of the whole plan shifting._
+
+- **Mon Dec 8** — The homestead map on paper: nine places (the wooden house, the tea terrace, the garden, the chicken coop, the fish pond, the gate, the west terrace, the ridge lookout, the stream), what each is for, the paths between them, the edges of the world (see design/map.md). *Goal: the map is fixed.* **Done, Dec 8.**
+- **Tue Dec 9** — The needs table, eight needs: hunger, thirst, energy, curiosity, companionship, closeness, mastery, beauty — rates, what fills each, where. Mastery enters as trees, not a number (see design/mastery.md). The mood rule written down: derived, never stored. *Goal: the needs table is fixed.* (My birthday; paper only, Matthew works late.)
+- **Wed Dec 10** — The design tightened: the cooking research note opened (the first mastery tree, researched before any practice exists), the day rhythm and diary format drafted. *Goal: nothing in the design left vague.*
 - **Fri Dec 11** — Design review with Matthew: map, needs, day rhythm, diary format. He adjusts or approves. *Goal: design signed off.* (His day off; the styling-test call is also today, the house stays on paper.)
 
 ## Piece 1 — The world alone (Dec 12–18)
