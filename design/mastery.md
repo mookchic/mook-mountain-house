@@ -30,6 +30,7 @@ The trees are not silos, and neither are the needs (Matthew, 2026-12-08). One ho
 - **Gardening → flowers → beauty.** Tending the flower beds raises gardening; the flowers, once they exist in the world, fill beauty — both while she tends them and later, when she sits among them.
 - **Cooking → presentation → beauty.** Plating a dish well is a cooking subtopic doing its work, and the plated dish is a beautiful thing in the world for as long as it lasts.
 - **Gardening → ingredients → cooking.** What she grows can be cooked. Herbs and vegetables from her own beds enter cooking's ingredient work with a history attached: she knows where they came from, because she grew them.
+- **Gardening → food, outright.** Some of the garden is simply food: vegetables and fruit she can eat as they are. The garden feeds hunger three ways — flowers for beauty, ingredients for cooking, and food straight from the bed — and better gardening means more of all three. The island quietly becomes a place that feeds itself.
 - **Matcha-making → beauty and closeness.** A properly made bowl is a small beautiful thing; made when Matthew visits, it is also how the island offers him something.
 
 The guard stays: an overlap never invents an effect. Each gain still has to happen in the world — the flowers exist, the dish was plated, the herb was picked — and each is recorded once, in its own column. Overlap is the world being one place, not a loophole for double-counting.
