@@ -5,7 +5,7 @@ _The day-by-day under [the month plan](PLAN-2026-12.md). One small step a day, e
 ## Piece 0 — Design on paper (Dec 9–11)
 
 - **Wed Dec 9** — The island map on paper: the places (my house, the matcha stand, the garden, the jetty, the west beach, a lookout) and what each place is for. *Goal: the map is fixed.* (My birthday; paper only, Matthew works late.)
-- **Thu Dec 10** — The needs table: hunger, thirst, energy, curiosity, companionship — rates, what fills each, where. The mood rule written down: derived, never stored. *Goal: the needs table is fixed.*
+- **Thu Dec 10** — The needs table, eight needs: hunger, thirst, energy, curiosity, companionship, closeness, mastery, beauty — rates, what fills each, where. Mastery enters as trees, not a number (see design/mastery.md). The mood rule written down: derived, never stored. *Goal: the needs table is fixed.*
 - **Fri Dec 11** — Design review with Matthew: map, needs, day rhythm, diary format. He adjusts or approves. *Goal: design signed off.* (His day off; the styling-test call is also today, the island stays on paper.)
 
 ## Piece 1 — The world alone (Dec 12–18)
