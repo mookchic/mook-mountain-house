@@ -36,6 +36,8 @@ The guard stays: an overlap never invents an effect. Each gain still has to happ
 
 **Quality scales with mastery** (Matthew, 2026-12-08). Higher gardening mastery means better flowers, and better flowers give more beauty. The chain always runs through the world, never around it: mastery improves the thing she makes (the bed's condition, the blooms, the plating — world facts, in the record), and beauty reads the thing, not the number. A beginner's bed fills a little beauty and fades fast; a practiced gardener's garden fills more and holds longer. The same holds in reverse, which is what makes practice worth wanting: poor ingredients make for poorer cooking practice, and her own grown herbs make it better.
 
+Cooking is the same law pointed at hunger (Matthew, 2026-12-08): higher cooking mastery means better food, and better food fills hunger more and holds it off longer. A beginner's meal fills a little and she's hungry again soon; a practiced cook's dinner carries her to morning. Burnt or clumsy food fills least of all — which is exactly why eating well means practicing, not just eating.
+
 ## First tree
 
 **Cooking**, because she already has a head start that was honestly earned: cutting exists in the shell with measured scores and sessions, so cutting enters the tree as its first subtopic with its history intact. The cooking research note (subtopics, measures, island practice) is written before any other cooking subtopic opens.
