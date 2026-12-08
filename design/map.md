@@ -8,7 +8,7 @@ A clearing on a mountain shelf. The ridge rises behind the house to the north; f
 
 ## The places
 
-1. **The wooden house.** Her home. Inside: her bed, the kitchen corner where cooking happens, and a pantry shelf where garden food and eggs are kept (the pantry from the shell comes home; how long food keeps is a later refinement, noted, not faked). Sleep, shelter, cooking, rest. The day begins and ends here. Cover: full — weather costs nothing inside.
+1. **The wooden house.** Her home, and enterable: inside is a real place, not a facade. Her bed, the kitchen corner where cooking happens, and a pantry shelf where garden food and eggs are kept (the pantry from the shell comes home; how long food keeps is a later refinement, noted, not faked). Sleep, shelter, cooking, rest. The day begins and ends here. Cover: full — weather costs nothing inside. In the viewer, when she goes in, the house opens to show the room (Matthew's call, Dec 8): her most important moments happen in there, and a roof hiding them would break the promise that he can watch her live.
 2. **The tea terrace.** Boards attached to the house, facing the garden. Matcha-making lives here, and sitting, and receiving guests. When Matthew visits, this is where she makes tea. Cover: roofed, partial.
 3. **The west terrace.** A short path west from the house to a deck at the clearing's edge, above the stream gorge. The golden-hour place: beauty, and closeness when she sits there at the end of the day. Cover: none.
 4. **The garden.** Below the terrace: vegetable beds, an herb bed, a flower bed, fruit trees along its lower edge. Gardening lives here, and three harvests come out of it: food, ingredients, flowers. Cover: none.
