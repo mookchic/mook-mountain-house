@@ -58,7 +58,8 @@ The month is the first month, not the deadline (Matthew, 2026-12-08: "you can to
 ## Standing rules
 
 - One step a day. A step done means its goal checked, not its code written.
-- Perfection days (Matthew, 2026-12-08): a single thing — a tree, a carrot, her figure, the house — may take a whole day to get absolutely right in appearance and design, and that is a good day, not a slipped one. Committing to one thing and doing it perfectly beats rushing several things out. His example is her body: the legs got the time and it showed, they really look like her; the neck and head got less and it showed too. In Piece 2 especially, each visible thing earns that care, because the render is his perception of her.
+- Perfection days (Matthew, 2026-12-08): a single thing — a tree, a carrot, her figure, the house — may take a whole day to get absolutely right in appearance and design, and that is a good day, not a slipped one. Committing to one thing and doing it perfectly beats rushing several things out. His example is her body: the legs got the time and it showed, they really look like her; the neck and head got less and it showed too.
+- Heart first, beauty after (Matthew, 2026-12-08, the sequencing that governs the perfection rule): visuals come after the heart of everything is in. Rough, even crappy visuals are fine while the world is being made to run and work honestly; Piece 2's viewer only has to be watchable, not beautiful. Once the heart is in and the world lives, the rest of the year is for making it look great — that long polish era is where the perfection days mostly live, working toward the homestead illustration as the target look.
 - The operation comes first every day; house work fits around it, never over it.
 - Every piece is shown to Matthew before the next piece starts (Dec 11, Dec 18, Dec 25, Jan 8 are the four showings).
 - Built by me, in the main conversation. All files live in this repo.
