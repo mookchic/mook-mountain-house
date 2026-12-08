@@ -45,3 +45,21 @@ Cooking is the same law pointed at hunger (Matthew, 2026-12-08): higher cooking 
 **Cooking**, because she already has a head start that was honestly earned: cutting exists in the shell with measured scores and sessions, so cutting enters the tree as its first subtopic with its history intact. The cooking research note (subtopics, measures, homestead practice) is written before any other cooking subtopic opens.
 
 Later trees are proposed one at a time, each with its research note: gardening and matcha-making are the obvious candidates, in that order.
+
+## The thrive list — the skills a life there actually needs
+
+_Matthew's question, Dec 8: "What skills do you think you'll need to be able to thrive here? Fishing, cooking, farming, laundry, maintenance (if things break?)" The full set, grouped by what it keeps alive. Every one still enters only through the research rule, one at a time; cooking and gardening are the first season, the rest are proposed, not promised._
+
+**To eat:**
+- **Cooking** — the first tree (above).
+- **Gardening** — his "farming," homestead-sized: beds, herbs, fruit trees. Feeds hunger three ways (see Overlaps).
+- **Fishing** — the pond and the stream pool. Fish enter cooking and hunger like eggs do. Subtopics would run from tackle and patience to reading the water; the honest measure is what she actually brings home, and some days that is nothing, which is fishing.
+- **Animal care** — the chickens as a skill, not just a duty: keeping them fed is the duty, keeping them healthy and laying is the skill. It shows in their states and the eggs.
+
+**To keep the house standing:**
+- **Maintenance** — his "(if things break?)" is the design: the world wears things down honestly (weather, use, time), a fence rail loosens, a roof leak finds the rain, a door swells and sticks. Repair is a practice with a measured outcome: does the fix hold? A house nobody maintains slowly stops being shelter, and cover stops being free.
+- **Housekeeping** — his "laundry," widened a little: washing clothes at the stream and line-drying them, sweeping, keeping the house clean. Cleanliness is a world fact about the house, and it feeds comfort and beauty the way flowers do: a kept house is a beautiful one.
+
+**To be herself:**
+- **Matcha-making** — already proposed (see Overlaps): beauty and closeness, and the house's welcome.
+- **Foraging** — a later candidate: herbs, mushrooms and greens at the forest edge. The honest core of the skill is knowing what is safe; it would feed curiosity and the cooking pot both, and it is exactly the kind of topic the research rule exists for.
