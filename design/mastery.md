@@ -34,6 +34,8 @@ The trees are not silos, and neither are the needs (Matthew, 2026-12-08). One ho
 
 The guard stays: an overlap never invents an effect. Each gain still has to happen in the world — the flowers exist, the dish was plated, the herb was picked — and each is recorded once, in its own column. Overlap is the world being one place, not a loophole for double-counting.
 
+**Quality scales with mastery** (Matthew, 2026-12-08). Higher gardening mastery means better flowers, and better flowers give more beauty. The chain always runs through the world, never around it: mastery improves the thing she makes (the bed's condition, the blooms, the plating — world facts, in the record), and beauty reads the thing, not the number. A beginner's bed fills a little beauty and fades fast; a practiced gardener's garden fills more and holds longer. The same holds in reverse, which is what makes practice worth wanting: poor ingredients make for poorer cooking practice, and her own grown herbs make it better.
+
 ## First tree
 
 **Cooking**, because she already has a head start that was honestly earned: cutting exists in the shell with measured scores and sessions, so cutting enters the tree as its first subtopic with its history intact. The cooking research note (subtopics, measures, island practice) is written before any other cooking subtopic opens.
