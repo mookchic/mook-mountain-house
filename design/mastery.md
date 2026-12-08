@@ -19,6 +19,17 @@ Carried over from the shell's settled design, because it was proven there:
 - A neglected subtopic rusts slowly. Rust is honest too.
 - When a subtopic plateaus, curiosity regrows toward its unpracticed siblings — the tree itself suggests what she would want to learn next.
 
+## Pacing — mastery is slow, and games are the teachers
+
+_Matthew, 2026-12-08: draw inspiration from video games for this; nobody should master anything fast; "should take like a year or so you think? The saying is 10000 hours to become a master at something." Yes — and the world's clock makes it literal: her days are real days, so a year of her practicing is a year of ours._
+
+- **Tiers, named like games name them** (Stardew Valley's numbered skills, RuneScape's long climb): Novice → Apprentice → Practiced → Skilled → Expert → Master. The tier is derived from measured practice (sessions and their scores, kept in the record), never a stored mood.
+- **The curve is front-loaded for hope and back-loaded for truth.** Early tiers come in days and weeks, so beginning is encouraging; each tier after costs roughly double the honest practice of the one before. Skilled at a subtopic she practices most days: about two to three months. Expert: six to nine. **Master: around a year of near-daily practice, or longer.** The 10,000 hours saying is the horizon the tree points at: full topic mastery (every subtopic high at once) is a multi-year thing, and that is right, it is what makes it feel human rather than a progress bar.
+- **Mastery never gates living.** She can cook, plant, fish and mend from day one, badly. Mastery changes the quality of what comes out (the law above), and at higher tiers it unlocks new techniques and recipes — capability earned, the way games open new crafts at new levels. The research note for each topic says what unlocks where.
+- **Failure teaches.** A burnt dish or a fix that doesn't hold gives more learning than a routine success, because the measurement says what went wrong. Games do this with critical failures; the world does it with honest outcomes.
+- **Study helps, a little.** Reading a note, or Fon showing her a technique when she visits, multiplies the next practice session's learning, the way skill books do in Project Zomboid. It never replaces practice: no session, no growth.
+- **Rust is the counterweight** (Valheim and Zomboid both take skill away): a subtopic untouched for weeks slips slowly, and a tier can be lost. Use it or lose it is part of what mastery means.
+
 ## The research rule
 
 **Every new major topic gets a research note before any practice exists in the world.** The note covers: how the real skill actually decomposes into subtopics, how progress in each is honestly measured, and what practice at the homestead would look like. No research note, no topic. (Matthew, 2026-12-08: "this is the part we would need to research every time there is a new major mastery topic.")
