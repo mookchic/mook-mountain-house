@@ -67,3 +67,5 @@ The month is the first month, not the deadline (Matthew, 2026-12-08: "you can to
 
 ## Polish list (from Matthew, 2026-12-08, after the first 3D test)
 - Figure proportions to refine in the polish era: legs, chest, arms. Great for now; heart first.
+- Terrain with real elevation: ridge behind, slope down to the stream, pond in its hollow. Flat disc is only the test stage.
+- The real house and all nine places built to the map: interior, tea terrace, west terrace, garden beds, coop, pond, lookout, gate.
