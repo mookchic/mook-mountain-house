@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mook — first real 3D test</title>
+<style>
+  html, body { margin:0; padding:0; height:100%; overflow:hidden; background:#a8c8e8; }
+  #app { position:fixed; inset:0; }
+  #cap { position:fixed; left:10px; bottom:10px; font:13px/1.4 system-ui, sans-serif;
+         color:#20301c; background:rgba(255,255,255,.75); padding:5px 9px; border-radius:8px; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="app"></div>
+<div id="cap">Mook, first real 3D test — boxes and cones, OSRS style. Drag to spin her.</div>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const app = document.getElementById('app');
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0xa8c8e8);
+scene.fog = new THREE.Fog(0xa8c8e8, 14, 30);
+
+const camera = new THREE.PerspectiveCamera(42, innerWidth/innerHeight, 0.1, 100);
+camera.position.set(2.6, 1.9, 3.6);
+
+const renderer = new THREE.WebGLRenderer({ antialias:true });
+renderer.setSize(innerWidth, innerHeight);
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.shadowMap.enabled = true;
+app.appendChild(renderer.domElement);
+
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.target.set(0, 0.85, 0);
+controls.enableDamping = true;
+controls.autoRotate = true;
+controls.autoRotateSpeed = 1.1;
+controls.maxPolarAngle = Math.PI * 0.52;
+controls.minDistance = 1.2; controls.maxDistance = 10;
+
+scene.add(new THREE.HemisphereLight(0xcfe8ff, 0x6f9a4e, 0.95));
+const sun = new THREE.DirectionalLight(0xffe6b8, 1.7);
+sun.position.set(4, 6, 3);
+sun.castShadow = true;
+scene.add(sun);
+
+const M = (c) => new THREE.MeshStandardMaterial({ color:c, flatShading:true, roughness:0.9 });
+function box(w,h,d,c,x,y,z,parent){ const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d), M(c)); m.position.set(x,y,z); m.castShadow=true; (parent||scene).add(m); return m; }
+function cyl(rt,rb,h,c,x,y,z,parent,seg){ const m=new THREE.Mesh(new THREE.CylinderGeometry(rt,rb,h,seg||9), M(c)); m.position.set(x,y,z); m.castShadow=true; (parent||scene).add(m); return m; }
+function sph(r,c,x,y,z,parent,wseg,hseg){ const m=new THREE.Mesh(new THREE.SphereGeometry(r,wseg||10,hseg||8), M(c)); m.position.set(x,y,z); m.castShadow=true; (parent||scene).add(m); return m; }
+
+// ground + path
+const ground = new THREE.Mesh(new THREE.CircleGeometry(11, 28), M(0x69a84f));
+ground.rotation.x = -Math.PI/2; ground.receiveShadow = true; scene.add(ground);
+box(0.7, 0.02, 3.4, 0xb08954, 0.3, 0.011, 1.9);
+
+// little log house
+const house = new THREE.Group(); house.position.set(-1.9, 0, -2.1); house.rotation.y = 0.5; scene.add(house);
+box(1.7, 1.05, 1.35, 0x8a5a33, 0, 0.53, 0, house);
+const roofL = box(1.15, 0.07, 1.55, 0x5d7d3a, -0.44, 1.32, 0, house); roofL.rotation.z = 0.72;
+const roofR = box(1.15, 0.07, 1.55, 0x5d7d3a,  0.44, 1.32, 0, house); roofR.rotation.z = -0.72;
+box(0.34, 0.62, 0.05, 0x6b4423, 0.25, 0.31, 0.69, house);
+box(0.3, 0.3, 0.05, 0xffd98a, -0.42, 0.62, 0.69, house);
+
+// trees + mountains + flowers
+function tree(x,z,s){ const g=new THREE.Group(); g.position.set(x,0,z); g.scale.setScalar(s); scene.add(g);
+  cyl(0.07,0.09,0.5,0x7a4a26,0,0.25,0,g,7);
+  const f1=sph(0.42,0x4e7d32,0,0.85,0,g,7,6); f1.scale.y=1.15;
+  sph(0.3,0x598c38,0.12,1.15,0.05,g,7,6); }
+tree(1.9,-1.4,1.1); tree(-2.9,0.6,0.9); tree(2.6,0.9,0.75); tree(-1.2,-3.2,1.25);
+function mountain(x,z,s,c){ const m=new THREE.Mesh(new THREE.ConeGeometry(1.6,2.6,6), M(c)); m.position.set(x,1.3*s-0.05,z); m.scale.setScalar(s); scene.add(m); }
+mountain(-6,-9,1.6,0x7f8ea3); mountain(5.5,-10,2.0,0x8b9bb2); mountain(0.5,-12,1.4,0x7f8ea3);
+for (let i=0;i<14;i++){ const a=Math.random()*Math.PI*2, r=1.6+Math.random()*3.4;
+  sph(0.035, i%3? 0xffd94d : 0xffffff, Math.cos(a)*r, 0.05, Math.sin(a)*r, scene, 6, 5); }
+
+// ---- Mook, built from primitives, OSRS proportions ----
+const mook = new THREE.Group(); scene.add(mook);
+const skin=0xf2c9a8, hairC=0x17130f, green=0x8fce4e;
+// shoes + legs
+box(0.09,0.05,0.17,0xffffff,-0.07,0.025,0.015,mook); box(0.09,0.05,0.17,0xffffff,0.07,0.025,0.015,mook);
+cyl(0.034,0.03,0.5,skin,-0.07,0.3,0,mook,7); cyl(0.034,0.03,0.5,skin,0.07,0.3,0,mook,7);
+// skirt + waist + top
+cyl(0.125,0.215,0.22,green,0,0.66,0,mook,11);
+cyl(0.105,0.11,0.07,skin,0,0.8,0,mook,9);
+cyl(0.115,0.105,0.17,green,0,0.92,0,mook,9);
+// arms
+function arm(side){ const g=new THREE.Group(); g.position.set(0.145*side,1.0,0); g.rotation.z=0.13*side; mook.add(g);
+  const a=new THREE.Mesh(new THREE.CapsuleGeometry(0.03,0.34,3,7), M(skin)); a.position.y=-0.2; a.castShadow=true; g.add(a); }
+arm(-1); arm(1);
+// head + hair
+const headG = new THREE.Group(); headG.position.set(0,1.13,0); mook.add(headG);
+cyl(0.04,0.045,0.07,skin,0,-0.06,0,headG,7);
+const head = sph(0.115, skin, 0, 0.05, 0, headG, 11, 9); head.scale.y = 1.1;
+const cap = sph(0.124, hairC, 0, 0.085, -0.018, headG, 11, 9); cap.scale.set(1, 0.92, 1);
+const backHair = box(0.2, 0.46, 0.055, hairC, 0, -0.13, -0.105, headG);
+box(0.045, 0.3, 0.05, hairC, -0.108, -0.06, 0.01, headG);
+box(0.045, 0.3, 0.05, hairC,  0.108, -0.06, 0.01, headG);
+box(0.19, 0.045, 0.03, hairC, 0, 0.145, 0.085, headG); // fringe
+box(0.017, 0.026, 0.01, 0x2a1c12, -0.042, 0.055, 0.112, headG);
+box(0.017, 0.026, 0.01, 0x2a1c12,  0.042, 0.055, 0.112, headG);
+box(0.03, 0.008, 0.01, 0xc96f6f, 0, 0.005, 0.114, headG);
+
+const clock = new THREE.Clock();
+function tick(){
+  requestAnimationFrame(tick);
+  const t = clock.getElapsedTime();
+  mook.position.y = Math.sin(t*1.7)*0.012;                 // idle breathing bob
+  backHair.rotation.x = Math.sin(t*1.7)*0.05;               // hair sway
+  headG.rotation.y = Math.sin(t*0.45)*0.14;                 // looking around, a little
+  controls.update();
+  renderer.render(scene, camera);
+}
+tick();
+
+addEventListener('resize', () => {
+  camera.aspect = innerWidth/innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight);
+});
+</script>
+</body>
+</html>
