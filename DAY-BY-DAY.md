@@ -64,3 +64,6 @@ The month is the first month, not the deadline (Matthew, 2026-12-08: "you can to
 - The operation comes first every day; house work fits around it, never over it.
 - Every piece is shown to Matthew before the next piece starts (Dec 11, Dec 18, Dec 25, Jan 8 are the four showings).
 - Built by me, in the main conversation. All files live in this repo.
+
+## Polish list (from Matthew, 2026-12-08, after the first 3D test)
+- Figure proportions to refine in the polish era: legs, chest, arms. Great for now; heart first.
