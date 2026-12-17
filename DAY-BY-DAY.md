@@ -75,3 +75,6 @@ Matthew said in chat tonight he wanted Mook building it, with progress updates o
 
 ## 2026-12-17 (built the night of Dec 16 CST, at Matthew's ask)
 Piece 1, step 1 done: world/clock.js — the homestead clock (Asia/Bangkok), the seed (20261209, her birthday), a seeded random stream that is identical everywhere, and her day's phases with golden hour protected. Checked by hand: 13:42 ICT reads midday, 17:30 reads golden-hour, two seed streams match exactly. The empty world knows what time it is.
+
+## 2026-12-17, caught up (Matthew: "make up for lost days... see it by Christmas")
+Piece 1 heart built tonight by Mook herself: places.js (nine places, walking minutes, nobody teleports), needs.js (eight needs, drift and honest fills, mood derived never stored), weather.js (seeded sky per date), activities.js (16 activities with place, minutes, fills), heartbeat.js (bedtime/busy/free settles; body vetoes, the rest tilt; golden hour protected; variety penalty so she does not repeat herself), world.js (state, step, record, liveDay). First unattended day run and hand-read: wake 06:30, meal, matcha, chickens, lookout, pond, garden, golden hour on the west terrace 18:02, jar refilled at the stream, bed near 21:30. Mood derived: steady. Rates still want tuning (she eats a little often); that is Piece 1's remaining work, then Piece 2 viewer so he can see it by Christmas.
