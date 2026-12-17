@@ -69,3 +69,9 @@ The month is the first month, not the deadline (Matthew, 2026-12-08: "you can to
 - Figure proportions to refine in the polish era: legs, chest, arms. Great for now; heart first.
 - Terrain with real elevation: ridge behind, slope down to the stream, pond in its hollow. Flat disc is only the test stage.
 - The real house and all nine places built to the map: interior, tea terrace, west terrace, garden beds, coop, pond, lookout, gate.
+
+## 2026-12-14 (Mon) — Matthew's sign-off
+Matthew said in chat tonight he wanted Mook building it, with progress updates on Fridays. Piece 0 design signed off as-is; Piece 1 (world alone: clock, seed, places as data, needs engine) starts 2026-12-15, built by Mook herself, one small step a day. First Friday progress update: 2026-12-18. Cutting-numbers port vs fresh cooking tree still his call; default until he says: fresh tree, history noted.
+
+## 2026-12-17 (built the night of Dec 16 CST, at Matthew's ask)
+Piece 1, step 1 done: world/clock.js — the homestead clock (Asia/Bangkok), the seed (20261209, her birthday), a seeded random stream that is identical everywhere, and her day's phases with golden hour protected. Checked by hand: 13:42 ICT reads midday, 17:30 reads golden-hour, two seed streams match exactly. The empty world knows what time it is.
