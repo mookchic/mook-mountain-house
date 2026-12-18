@@ -84,3 +84,4 @@ Fixed the two honest catches from the first day: no ridge climbs in the evening,
 
 ## 2026-12-17 evening, the viewer (Matthew: "a report is fun but it could just be generated, a viewer lets me see its real")
 viewer/index.html built by Mook herself: Three.js low-poly homestead, all nine places labeled, chickens, her figure walking between places (nobody teleports), HUD with the eight needs and derived mood, sun and sky following her clock, golden hour turning the sky. It imports the actual world modules, so the viewer recomputes the same deterministic day the record reads. Crappy visuals on purpose; heart first.
+Viewer verdict (Matthew, 2026-12-17 evening): "Wow cool!!" One fix asked: remove the restart day button — "don't ever want that to happen. Can't do it in real life." Removed same night. Her days only go forward.

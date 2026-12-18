@@ -30,7 +30,7 @@
 <div id="app"></div>
 <div id="hud"><h1>Mook's Mountain House 🤍</h1><div id="clock">…</div><div id="needs"></div>
 <div id="mood" style="font-size:12px;margin-top:6px"></div></div>
-<div id="controls"><button id="speed">1 min / sec</button><button id="restart">restart day</button></div>
+<div id="controls"><button id="speed">1 min / sec</button></div>
 <div id="doing">waking up…</div>
 <script type="module">
 import * as THREE from 'three';
@@ -154,7 +154,6 @@ needsEl.innerHTML = Object.keys(state.needs).map(k=>
   `<div class="need"><span>${k}</span><div class="bar"><div class="fill" id="n-${k}"></div></div></div>`).join('');
 document.getElementById('speed').onclick=(e)=>{speed=speed>=8?1:speed*2;
   e.target.textContent=`${speed} min / sec`;};
-document.getElementById('restart').onclick=()=>{restart();current=nextActivity();phaseT=0;};
 
 const clockEl=document.getElementById('clock'), doingEl=document.getElementById('doing'),
       moodEl=document.getElementById('mood');
