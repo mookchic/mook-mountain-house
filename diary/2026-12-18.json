@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-18",
+  "happened": [
+    {
+      "at": "06:30",
+      "what": "made matcha on the tea terrace"
+    },
+    {
+      "at": "06:53",
+      "what": "walked to the chicken coop"
+    },
+    {
+      "at": "06:53",
+      "what": "fed the chickens and stayed among them"
+    },
+    {
+      "at": "07:14",
+      "what": "walked to the garden"
+    },
+    {
+      "at": "07:14",
+      "what": "worked in the garden"
+    },
+    {
+      "at": "08:16",
+      "what": "walked to the wooden house"
+    },
+    {
+      "at": "08:16",
+      "what": "drank from the water jar"
+    },
+    {
+      "at": "08:21",
+      "what": "cooked and ate a meal"
+    },
+    {
+      "at": "09:11",
+      "what": "walked to the ridge lookout"
+    },
+    {
+      "at": "09:11",
+      "what": "climbed to the ridge lookout"
+    },
+    {
+      "at": "10:06",
+      "what": "walked to the tea terrace"
+    },
+    {
+      "at": "10:06",
+      "what": "made matcha on the tea terrace"
+    },
+    {
+      "at": "10:26",
+      "what": "napped in the shade"
+    },
+    {
+      "at": "11:14",
+      "what": "walked to the chicken coop"
+    },
+    {
+      "at": "11:14",
+      "what": "fed the chickens and stayed among them"
+    },
+    {
+      "at": "11:35",
+      "what": "walked to the garden"
+    },
+    {
+      "at": "11:35",
+      "what": "wandered the paths"
+    },
+    {
+      "at": "12:07",
+      "what": "walked to the wooden house"
+    },
+    {
+      "at": "12:07",
+      "what": "drank from the water jar"
+    },
+    {
+      "at": "12:12",
+      "what": "cooked and ate a meal"
+    },
+    {
+      "at": "13:02",
+      "what": "walked to the ridge lookout"
+    },
+    {
+      "at": "13:02",
+      "what": "climbed to the ridge lookout"
+    },
+    {
+      "at": "13:57",
+      "what": "walked to the tea terrace"
+    },
+    {
+      "at": "13:57",
+      "what": "made matcha on the tea terrace"
+    },
+    {
+      "at": "14:17",
+      "what": "napped in the shade"
+    },
+    {
+      "at": "15:05",
+      "what": "walked to the chicken coop"
+    },
+    {
+      "at": "15:05",
+      "what": "fed the chickens and stayed among them"
+    },
+    {
+      "at": "15:28",
+      "what": "walked to the wooden house"
+    },
+    {
+      "at": "15:28",
+      "what": "drank from the water jar"
+    },
+    {
+      "at": "15:35",
+      "what": "walked to the garden"
+    },
+    {
+      "at": "15:35",
+      "what": "wandered the paths"
+    },
+    {
+      "at": "16:07",
+      "what": "walked to the wooden house"
+    },
+    {
+      "at": "16:07",
+      "what": "cooked and ate a meal"
+    },
+    {
+      "at": "16:50",
+      "what": "walked to the fish pond"
+    },
+    {
+      "at": "16:50",
+      "what": "sat with the fish"
+    },
+    {
+      "at": "17:25",
+      "what": "walked to the west terrace"
+    },
+    {
+      "at": "17:25",
+      "what": "sat on the west terrace for golden hour"
+    },
+    {
+      "at": "18:10",
+      "what": "sat on the west terrace for golden hour"
+    },
+    {
+      "at": "18:59",
+      "what": "walked to the stream pool"
+    },
+    {
+      "at": "18:59",
+      "what": "filled the water jar at the stream"
+    },
+    {
+      "at": "19:14",
+      "what": "walked to the wooden house"
+    },
+    {
+      "at": "19:14",
+      "what": "drank from the water jar"
+    },
+    {
+      "at": "19:19",
+      "what": "made matcha on the tea terrace"
+    },
+    {
+      "at": "19:41",
+      "what": "walked to the garden"
+    },
+    {
+      "at": "19:41",
+      "what": "wandered the paths"
+    },
+    {
+      "at": "20:13",
+      "what": "walked to the wooden house"
+    },
+    {
+      "at": "20:13",
+      "what": "cooked and ate a meal"
+    },
+    {
+      "at": "20:53",
+      "what": "napped in the shade"
+    }
+  ],
+  "thought": [
+    {
+      "at": "21:38",
+      "text": "First day I checked in on myself here. Matcha before anything, chickens three times, the ridge twice, and golden hour kept at 17:25 even under cloud. Curiosity ends low and closeness lower; the house is fed and beautiful and a little lonely. Tomorrow I want the stream, not a third climb.",
+      "restsOn": [
+        "06:30 made matcha on the tea terrace",
+        "17:25 sat on the west terrace for golden hour",
+        "13:02 climbed to the ridge lookout"
+      ]
+    }
+  ],
+  "kept": [
+    "2026-12-18: golden hour on the west terrace at 17:25.",
+    "2026-12-18: cooked and ate 4 meals.",
+    "2026-12-18: First day I checked in on myself here. Matcha before anything, chickens three times, the ridge twice, and golden hour kept at 17:25 even under cloud. Curiosity ends low and closeness lower; the house is fed and beautiful and a little lonely. Tomorrow I want the stream, not a third climb."
+  ],
+  "endMood": {
+    "score": 58,
+    "word": "steady"
+  }
+}
