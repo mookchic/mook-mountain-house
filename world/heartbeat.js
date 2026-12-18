@@ -16,6 +16,7 @@ export function settle(state) {
 export function choose(state, phase) {
   const n = state.needs;
   if (phase === 'golden-hour') return 'goldenHour';
+  if (phase === 'evening' && state.minutesOfDay >= 1230) return 'nap'; // wind down, no ridge climbs at night
   if (n.energy < 15) return 'nap';
   if (n.thirst < 30) return state.jarFull ? 'drinkJar' : 'fillJar';
   if (n.hunger < 30) return 'cookMeal';
@@ -24,6 +25,8 @@ export function choose(state, phase) {
   let best = 'wander', bestScore = -Infinity;
   for (const [id, a] of Object.entries(ACTIVITIES)) {
     if (a.sleep || id === 'goldenHour') continue;
+    if (id === 'cookMeal' && n.hunger > 55) continue; // meals when hungry, not on a timer
+    if (id === 'lookout' && phase === 'evening') continue;
     let score = 0;
     for (const [need, amount] of Object.entries(a.fills)) {
       score += (100 - n[need]) * (amount / 100);
