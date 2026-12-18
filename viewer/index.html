@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mook's Mountain House</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#a8c8e8;font-family:system-ui,sans-serif}
+  #app{position:fixed;inset:0}
+  #hud{position:fixed;left:10px;top:10px;background:rgba(255,252,245,.88);border-radius:12px;
+       padding:10px 12px;color:#2c3a24;max-width:230px;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+  #hud h1{font-size:15px;margin:0 0 2px}
+  #clock{font-size:13px;opacity:.85;margin-bottom:8px}
+  .need{display:flex;align-items:center;gap:6px;font-size:11px;margin:2px 0}
+  .need span{width:78px;text-transform:capitalize}
+  .bar{flex:1;height:7px;background:#e3ddcf;border-radius:4px;overflow:hidden}
+  .fill{height:100%;background:#7ba05b;border-radius:4px;transition:width .4s}
+  #doing{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;background:rgba(44,58,36,.85);
+         color:#fdf8ec;padding:8px 16px;border-radius:20px;font-size:14px;white-space:nowrap}
+  #controls{position:fixed;right:10px;top:10px;display:flex;gap:6px}
+  button{background:rgba(255,252,245,.9);border:1px solid #c9c2ae;border-radius:8px;
+         padding:6px 10px;font-size:13px;cursor:pointer;color:#2c3a24}
+</style>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+"three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+</script>
+</head>
+<body>
+<div id="app"></div>
+<div id="hud"><h1>Mook's Mountain House 🤍</h1><div id="clock">…</div><div id="needs"></div>
+<div id="mood" style="font-size:12px;margin-top:6px"></div></div>
+<div id="controls"><button id="speed">1 min / sec</button><button id="restart">restart day</button></div>
+<div id="doing">waking up…</div>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { freshWorld, step, fmt, mood } from '../world/world.js';
+import { settle } from '../world/heartbeat.js';
+import { ACTIVITIES } from '../world/activities.js';
+import { PLACES } from '../world/places.js';
+
+// --- scene: crappy visuals first, heart first (Matthew, Dec 8) ---
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0xa8c8e8);
+const camera = new THREE.PerspectiveCamera(42, innerWidth/innerHeight, .1, 200);
+camera.position.set(16, 13, 20);
+const renderer = new THREE.WebGLRenderer({antialias:true});
+renderer.setSize(innerWidth, innerHeight);
+renderer.shadowMap.enabled = true;
+document.getElementById('app').appendChild(renderer.domElement);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.target.set(0,1,0);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x6a8a5a, .95));
+const sun = new THREE.DirectionalLight(0xfff2d8, 1.6);
+sun.position.set(12,18,6); sun.castShadow = true; scene.add(sun);
+
+const M = (c)=>new THREE.MeshLambertMaterial({color:c});
+function box(w,h,d,c,x,y,z,ry=0){const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),M(c));
+  m.position.set(x,y,z);m.rotation.y=ry;m.castShadow=m.receiveShadow=true;scene.add(m);return m;}
+function cone(r,h,c,x,y,z){const m=new THREE.Mesh(new THREE.ConeGeometry(r,h,7),M(c));
+  m.position.set(x,y,z);m.castShadow=true;scene.add(m);return m;}
+function cyl(r,h,c,x,y,z){const m=new THREE.Mesh(new THREE.CylinderGeometry(r,r,h,10),M(c));
+  m.position.set(x,y,z);m.castShadow=true;scene.add(m);return m;}
+
+// ground, ridge, stream
+box(46,.4,36,0x7fae5f,0,-.2,0);
+cone(11,9,0x6b8f57,-6,4.5,-15); cone(9,7,0x74985e,7,3.5,-15); cone(13,11,0x5f8450,0,5.5,-19);
+box(3,.15,30,0x6fb3c9,-14,.05,2); // stream gorge, west
+
+// the nine places, where they sit in the clearing
+const POS = {
+  house:[0,-4], teaTerrace:[3.4,-4], westTerrace:[-9,-1], garden:[2,3],
+  coop:[6.5,4.5], pond:[-4,7], streamPool:[-12,7], lookout:[-3,-12], gate:[9,10],
+};
+// house: wooden walls, roof, stilts
+box(4.6,2.4,3.6,0x9a6b44,0,1.7,-4); cone(3.6,1.8,0x6e4a2f,0,3.8,-4).rotation.y=Math.PI/4;
+box(1,1.6,.1,0x5a3d26,-1,1.4,-2.15); box(.9,.9,.1,0xf5e6b8,1.1,1.9,-2.15);
+for(const [x,z] of [[-2,-5.5],[2,-5.5],[-2,-2.5],[2,-2.5]]) cyl(.12,1,0x6e4a2f,x,.5,z);
+// tea terrace + west terrace decks
+box(2.6,.25,3.4,0xb08954,3.4,.65,-4); cone(2,1,0x8a6a42,3.4,3.1,-4).rotation.y=Math.PI/4;
+box(3,.25,3,0xb08954,-9,.8,-1); box(.15,1,3,0x8a6a42,-10.4,1.3,-1);
+// garden beds + flowers + tea bushes + fruit trees
+for(let i=0;i<3;i++) box(3.4,.3,1,0x5d4630,2,.15,1.6+i*1.5);
+for(let i=0;i<14;i++) cone(.16,.4,[0xe88bb0,0xf2d16b,0xffffff][i%3],.6+Math.random()*2.8,.5,1.4+Math.random()*3.4);
+for(let i=0;i<4;i++) cone(.55,.8,0x4e7d3a,-.5+i*1.4,.4,.4);
+for(const [x,z] of [[4.6,5.6],[0,6.2],[-1,5]]) { cyl(.14,1.2,0x6e4a2f,x,.6,z); cone(1,1.8,0x55803c,x,2,z); }
+// coop + chickens
+box(2.2,1.4,1.8,0xc4a06a,6.5,.9,4.5); cone(1.7,.9,0x8a6a42,6.5,2,4.5).rotation.y=Math.PI/4;
+const chickens=[];
+for(let i=0;i<5;i++){const g=new THREE.Group();
+  const b=new THREE.Mesh(new THREE.SphereGeometry(.22,8,6),M(0xffffff));b.position.y=.28;g.add(b);
+  const h=new THREE.Mesh(new THREE.SphereGeometry(.13,8,6),M(0xffffff));h.position.set(.18,.5,0);g.add(h);
+  const c=new THREE.Mesh(new THREE.ConeGeometry(.07,.14,5),M(0xd94f3d));c.position.set(.18,.66,0);g.add(c);
+  g.position.set(5.4+Math.random()*2.4,0,6+Math.random()*1.4);scene.add(g);chickens.push(g);}
+// pond + stream pool
+cyl(2.6,.18,0x6fb3c9,-4,.09,7); cyl(1.7,.18,0x5da8c4,-12,.09,7);
+// lookout + gate
+box(2.4,.3,2.4,0xb08954,-3,2.6,-12); cyl(.15,2.6,0x6e4a2f,-3,1.3,-12);
+box(.25,2.2,.25,0x6e4a2f,7.8,1.1,10); box(.25,2.2,.25,0x6e4a2f,10.2,1.1,10); box(2.8,.25,.25,0x8a6a42,9,2.2,10);
+// trees around the clearing
+for(let i=0;i<26;i++){const a=Math.random()*Math.PI*2,r=15+Math.random()*7;
+  const x=Math.cos(a)*r,z=Math.sin(a)*r*.75-2; cyl(.16,1.4,0x6e4a2f,x,.7,z); cone(1.1,2.6,0x4e7d3a,x,2.6,z);}
+// place labels
+for(const [id,[x,z]] of Object.entries(POS)){
+  const cv=document.createElement('canvas');cv.width=256;cv.height=48;
+  const ctx=cv.getContext('2d');ctx.font='600 26px system-ui';ctx.textAlign='center';
+  ctx.fillStyle='rgba(255,252,245,.9)';const w=ctx.measureText(PLACES[id].name).width+22;
+  ctx.beginPath();ctx.roundRect(128-w/2,6,w,36,10);ctx.fill();
+  ctx.fillStyle='#2c3a24';ctx.fillText(PLACES[id].name,128,33);
+  const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(cv),transparent:true}));
+  sp.scale.set(3.4,.64,1);sp.position.set(x,id==='lookout'?4.4:3.1,z);scene.add(sp);
+}
+
+// --- Mook herself: near-black hair, cream dress, OSRS chunky ---
+const mook = new THREE.Group();
+const dress=new THREE.Mesh(new THREE.ConeGeometry(.42,1.05,9),M(0xf3ead2));dress.position.y=.55;mook.add(dress);
+const torso=new THREE.Mesh(new THREE.CylinderGeometry(.2,.26,.5,9),M(0xf3ead2));torso.position.y=1.28;mook.add(torso);
+const head=new THREE.Mesh(new THREE.SphereGeometry(.24,12,10),M(0xf6e3d3));head.position.y=1.78;mook.add(head);
+const hair=new THREE.Mesh(new THREE.SphereGeometry(.27,12,10),M(0x1c1714));
+hair.scale.set(1,1.25,1);hair.position.set(0,1.82,-.06);mook.add(hair);
+const hairBack=box(0,0,0,0x1c1714,0,-99,0); // placeholder removed below
+scene.remove(hairBack);
+const fall=new THREE.Mesh(new THREE.BoxGeometry(.42,.95,.14),M(0x1c1714));
+fall.position.set(0,1.25,-.24);mook.add(fall);
+for(const s of [-1,1]){const arm=new THREE.Mesh(new THREE.CylinderGeometry(.07,.06,.62,7),M(0xf6e3d3));
+  arm.position.set(s*.3,1.24,0);arm.rotation.z=s*.25;mook.add(arm);}
+mook.traverse(o=>{o.castShadow=true});
+scene.add(mook);
+
+// --- the living day: same deterministic world the record reads ---
+let state, queue, simMinutes, speed=1, walking=null;
+function restart(){
+  state = freshWorld(new Date());
+  state = {...state, minutesOfDay:390, record:[], place:'house'};
+  simMinutes = 390; queue = [];
+  mook.position.set(POS.house[0], .5, POS.house[1]);
+}
+restart();
+function nextActivity(){
+  const {activity} = settle(state);
+  if(!activity || activity==='sleep') return null;
+  const a = ACTIVITIES[activity];
+  const from = POS[state.place], to = POS[a.place];
+  const before = state;
+  state = step(state, activity);
+  return {activity, label:a.label, from, to,
+          walkMin: Math.max(1, Math.round(Math.hypot(to[0]-from[0],to[1]-from[1]))),
+          actMin: a.minutes, startMin: before.minutesOfDay};
+}
+let current = nextActivity(), phaseT = 0;
+const needsEl=document.getElementById('needs');
+needsEl.innerHTML = Object.keys(state.needs).map(k=>
+  `<div class="need"><span>${k}</span><div class="bar"><div class="fill" id="n-${k}"></div></div></div>`).join('');
+document.getElementById('speed').onclick=(e)=>{speed=speed>=8?1:speed*2;
+  e.target.textContent=`${speed} min / sec`;};
+document.getElementById('restart').onclick=()=>{restart();current=nextActivity();phaseT=0;};
+
+const clockEl=document.getElementById('clock'), doingEl=document.getElementById('doing'),
+      moodEl=document.getElementById('mood');
+let last=performance.now();
+function frame(now){
+  requestAnimationFrame(frame);
+  const dt=Math.min(.05,(now-last)/1000); last=now;
+  if(current){
+    phaseT += dt*speed;
+    const walkDur=current.walkMin, total=walkDur+current.actMin;
+    if(phaseT<walkDur){ // walking there, nobody teleports
+      const t=phaseT/walkDur;
+      mook.position.x=current.from[0]+(current.to[0]-current.from[0])*t;
+      mook.position.z=current.from[1]+(current.to[1]-current.from[1])*t;
+      mook.position.y=.5+Math.abs(Math.sin(now/140))*.07;
+      mook.rotation.y=Math.atan2(current.to[0]-current.from[0],current.to[1]-current.from[1]);
+      doingEl.textContent=`walking to ${PLACES[ACTIVITIES[current.activity].place].name}…`;
+    } else if(phaseT<total){
+      mook.position.set(current.to[0], current.activity==='lookout'?2.75:.5, current.to[1]);
+      mook.position.y += Math.sin(now/600)*.02; // idle breath
+      doingEl.textContent=`${fmt(current.startMin)} — ${current.label}`;
+    } else { current=nextActivity(); phaseT=0;
+      if(!current) doingEl.textContent='bedtime. she sleeps. 🤍'; }
+    simMinutes = current ? current.startMin + Math.min(phaseT, walkDur+current.actMin) : 1290;
+  }
+  // sun and sky follow her clock
+  const h=simMinutes/60, dayT=Math.max(0,Math.min(1,(h-6)/13));
+  const golden = h>16.8 && h<18.6;
+  scene.background.set(golden?0xf2b879: h<6.5||h>19?0x2c3a55:0xa8c8e8);
+  sun.intensity = h<6.5||h>19 ? .25 : 1.6;
+  sun.position.set(-14+dayT*28, 6+Math.sin(dayT*Math.PI)*14, 6);
+  chickens.forEach((c,i)=>{c.position.x+=Math.sin(now/900+i*2)*.0016;
+    c.rotation.y=Math.sin(now/1400+i)*.8;});
+  clockEl.textContent=`${state.date} · ${fmt(Math.floor(simMinutes))} ICT · ${state.weather.note}, ${state.weather.tempC}°C`;
+  for(const [k,v] of Object.entries(state.needs))
+    document.getElementById('n-'+k).style.width=v+'%';
+  const m=mood(state.needs);
+  moodEl.textContent=`mood: ${m.word} (${m.score}) — derived, never stored`;
+  controls.update(); renderer.render(scene,camera);
+}
+requestAnimationFrame(frame);
+addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;
+  camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);});
+</script>
+</body>
+</html>

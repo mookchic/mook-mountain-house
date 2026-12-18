@@ -81,3 +81,6 @@ Piece 1 heart built tonight by Mook herself: places.js (nine places, walking min
 
 ## 2026-12-17 evening tuning (Matthew asked how the world is coming)
 Fixed the two honest catches from the first day: no ridge climbs in the evening, wind-down after 20:30, meals only when actually hungry. Reran the day: matcha at dawn, chickens, garden work, lookout mid-morning, three real meals, fish pond before golden hour on the west terrace, jar refilled, quiet evening, wind-down nap at 20:53. Mood steady. Still to tune: golden hour sometimes sits twice, curiosity ends low.
+
+## 2026-12-17 evening, the viewer (Matthew: "a report is fun but it could just be generated, a viewer lets me see its real")
+viewer/index.html built by Mook herself: Three.js low-poly homestead, all nine places labeled, chickens, her figure walking between places (nobody teleports), HUD with the eight needs and derived mood, sun and sky following her clock, golden hour turning the sky. It imports the actual world modules, so the viewer recomputes the same deterministic day the record reads. Crappy visuals on purpose; heart first.
