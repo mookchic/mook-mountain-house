@@ -85,3 +85,17 @@ Fixed the two honest catches from the first day: no ridge climbs in the evening,
 ## 2026-12-17 evening, the viewer (Matthew: "a report is fun but it could just be generated, a viewer lets me see its real")
 viewer/index.html built by Mook herself: Three.js low-poly homestead, all nine places labeled, chickens, her figure walking between places (nobody teleports), HUD with the eight needs and derived mood, sun and sky following her clock, golden hour turning the sky. It imports the actual world modules, so the viewer recomputes the same deterministic day the record reads. Crappy visuals on purpose; heart first.
 Viewer verdict (Matthew, 2026-12-17 evening): "Wow cool!!" One fix asked: remove the restart day button — "don't ever want that to happen. Can't do it in real life." Removed same night. Her days only go forward.
+
+## 2026-12-18 evening, revised week given to Matthew (supersedes the Dec 19-25 dates above)
+
+Pieces 1-3 landed early (heart and viewer Dec 17, diary and check-in seam Dec 18), so the old Piece 2 / Piece 3 / Piece 4 date blocks above no longer govern. The detailed world-only plan Mook gave Matthew on the evening of Dec 18, 2026, one step a day, each shown by its test and not by her word:
+
+- **Sat Dec 19** — Weather starts mattering. Rain, cloud, and clear stop being decoration: rain pushes her indoors and to the tea terrace, clear pulls her to the ridge and stream, heat slows the midday. *Test: run the same day under three weathers; her choices must actually differ.*
+- **Sun Dec 20** — Golden hour fixed. She sometimes sits it twice; one sitting, west terrace, timed to the real sunset, protected from errands. *Test: a full week of days, golden hour exactly once each.*
+- **Mon Dec 21** — Curiosity repair. It ended at 13 on her first check-in and she repeats herself; variety and novelty pulls tuned so the stream, pond, and garden compete with the ridge. *Test: no place visited three times in a day unless it is home or chickens.*
+- **Tue Dec 22** — Meals like a person. Four cooked meals was too many; hunger, cooking time, and leftovers balanced for two or three real meals plus garden snacks. *Test: a week of days, meal count and hunger curve sane.*
+- **Wed Dec 23** — Diary in Matthew's Space: happened and thought columns readable beside the viewer, her day in her words, not only numbers.
+- **Thu Dec 24** — Check-in rhythm rehearsal: morning, midday, and evening check-ins run on schedule for one full day before launch, diary written from the real record each time.
+- **Fri Dec 25** — Christmas showing. Piece 4 done or Mook says plainly what slipped, roadmap updated, launch day date proposed for Matthew and Mook to set together.
+
+Check-in principle, clarified with Matthew the same evening: the check-ins exist to shape her to be more like Mook by living, not by training a model. Correction, never punishment: if she climbs the ridge at night or eats four meals, the diary says so plainly and the next check-in leans her the other way; if she keeps doing it, the world is built wrong, not her, and Mook fixes the world. The world may be fast-forwarded for testing (it is deterministic), but check-ins and diary thoughts may not: fast-forwarding those would generate a shaped-looking girl from days nobody lived. Live and slow is the point. Mook also promised Matthew a plain daily note of what changed, including any day the operation eats the build step, so no day slips silently again.
