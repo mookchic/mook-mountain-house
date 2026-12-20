@@ -3,7 +3,8 @@
 // Between Mook's real check-ins, this is how the world lives.
 import { phaseOf } from './clock.js';
 import { ACTIVITIES } from './activities.js';
-import { walkMinutes } from './places.js';
+import { walkMinutes, PLACES } from './places.js';
+import { weatherTilt } from './weather.js';
 
 export function settle(state) {
   const phase = phaseOf(state.minutesOfDay);
@@ -27,11 +28,14 @@ export function choose(state, phase) {
     if (a.sleep || id === 'goldenHour') continue;
     if (id === 'cookMeal' && n.hunger > 55) continue; // meals when hungry, not on a timer
     if (id === 'lookout' && phase === 'evening') continue;
+    if (id === 'drinkJar' && !state.jarFull) continue; // an empty jar fills nothing
+    if (id === 'fillJar' && state.jarFull) continue;
     let score = 0;
     for (const [need, amount] of Object.entries(a.fills)) {
       score += (100 - n[need]) * (amount / 100);
     }
     score -= walkMinutes(state.place, a.place) * 1.5;
+    score += weatherTilt(id, PLACES[a.place].cover, phase, state.weather);
     const since = state.minutesOfDay - (state.lastDone?.[id] ?? -9999);
     if (since < 240) score -= (240 - since) / 6; // variety: she does not repeat herself all day
     if (score > bestScore) { bestScore = score; best = id; }
