@@ -16,7 +16,8 @@ export function settle(state) {
 // Body needs veto; the rest tilt. Golden hour is protected.
 export function choose(state, phase) {
   const n = state.needs;
-  if (phase === 'golden-hour') return 'goldenHour';
+  // Golden hour, once: one sitting timed to the sunset, never twice.
+  if (phase === 'golden-hour' && !state.lastDone?.goldenHour && state.minutesOfDay >= 1035) return 'goldenHour';
   if (phase === 'evening' && state.minutesOfDay >= 1230) return 'nap'; // wind down, no ridge climbs at night
   if (n.energy < 15) return 'nap';
   if (n.thirst < 30) return state.jarFull ? 'drinkJar' : 'fillJar';
