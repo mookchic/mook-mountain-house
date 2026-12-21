@@ -10,8 +10,8 @@ import { settle } from './heartbeat.js';
 export function freshWorld(date = new Date()) {
   const t = homesteadTime(date);
   return { date: t.date, minutesOfDay: t.minutesOfDay, place: 'house',
-           needs: freshNeeds(), jarFull: true, busyUntil: 0,
-           weather: weatherFor(t.date), record: [], lastDone: {} };
+           needs: freshNeeds(), jarDrinks: 3, busyUntil: 0, // one filled jar, three honest drinks
+           weather: weatherFor(t.date), record: [], lastDone: {}, visits: {} };
 }
 
 export function step(state, activityId) {
@@ -26,16 +26,17 @@ export function step(state, activityId) {
                   : fill(drift(needs, a.minutes), a.fills);
   if (a.cost) needs = fill(needs, Object.fromEntries(
     Object.entries(a.cost).map(([k, v]) => [k, -v])));
-  if (activityId === 'drinkJar') state.jarFull = false;
-  if (activityId === 'fillJar') state.jarFull = true;
+  const jarDrinks = activityId === 'drinkJar' ? Math.max(0, (state.jarDrinks ?? 0) - 1)
+                  : (activityId === 'fillJar' || activityId === 'soakStream') ? 3 : (state.jarDrinks ?? 3); // at the stream, she fills the jar
   state.record.push({ at: fmt(start), what: a.label });
-  return { ...state, lastDone: { ...state.lastDone, [activityId]: start }, minutesOfDay: minutes % 1440, place: a.place, needs,
+  return { ...state, visits: { ...state.visits, [a.place]: (state.visits?.[a.place] ?? 0) + 1 },
+           lastDone: { ...state.lastDone, [activityId]: start }, minutesOfDay: minutes % 1440, place: a.place, needs, jarDrinks,
            busyUntil: minutes % 1440 };
 }
 
 export function liveDay(state) {
   // Run one full day on the heartbeat alone, from wake to bed.
-  let s = { ...state, minutesOfDay: 390, record: [] };
+  let s = { ...state, minutesOfDay: 390, record: [], visits: {}, lastDone: {} };
   let guard = 0;
   while (s.minutesOfDay < 1290 && guard++ < 60) {
     const { activity } = settle(s);
