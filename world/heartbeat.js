@@ -34,7 +34,8 @@ export function choose(state, phase) {
   let best = 'wander', bestScore = -Infinity;
   for (const [id, a] of Object.entries(ACTIVITIES)) {
     if (a.sleep || id === 'goldenHour') continue;
-    if (id === 'cookMeal' && n.hunger > 55) continue; // meals when hungry, not on a timer
+    if (id === 'cookMeal' && n.hunger > 50) continue; // meals when hungry, not on a timer
+    if (id === 'eatRaw' && (n.hunger > 70 || n.hunger < 35)) continue; // garden fruit is a snack, not a meal
     if (['lookout','checkGate','soakStream','gardenWork','tendFlowers','wander'].includes(id) && phase === 'evening') continue; // no dark paths or garden work by night
     if (id === 'drinkJar' && !(state.jarDrinks > 0)) continue; // an empty jar fills nothing
     if (id === 'fillJar' && state.jarDrinks >= 3) continue; // a full jar needs no trip
@@ -44,6 +45,7 @@ export function choose(state, phase) {
     }
     score -= walkMinutes(state.place, a.place) * 1.5;
     score += weatherTilt(id, PLACES[a.place].cover, phase, state.weather);
+    if (id === 'eatRaw') score += 18; // a person snacks from her own garden
     const since = state.minutesOfDay - (state.lastDone?.[id] ?? -9999);
     if (since < 240) score -= (240 - since) / 6; // variety: she does not repeat herself all day
     // Novelty: a place she has not been today pulls; the third visit
