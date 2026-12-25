@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-25",
+  "happened": [
+    {
+      "at": "06:32",
+      "what": "walked to the garden"
+    },
+    {
+      "at": "06:32",
+      "what": "worked in the garden"
+    },
+    {
+      "at": "07:34",
+      "what": "walked to the tea terrace"
+    },
+    {
+      "at": "07:34",
+      "what": "made matcha on the tea terrace"
+    },
+    {
+      "at": "07:57",
+      "what": "walked to the fish pond"
+    },
+    {
+      "at": "07:57",
+      "what": "sat with the fish"
+    },
+    {
+      "at": "08:29",
+      "what": "walked to the stream pool"
+    },
+    {
+      "at": "08:29",
+      "what": "soaked in the stream pool"
+    },
+    {
+      "at": "09:14",
+      "what": "walked to the wooden house"
+    },
+    {
+      "at": "09:14",
+      "what": "cooked and ate a meal"
+    },
+    {
+      "at": "09:54",
+      "what": "drank from the water jar"
+    },
+    {
+      "at": "10:03",
+      "what": "walked to the gate"
+    },
+    {
+      "at": "10:03",
+      "what": "walked down to the gate"
+    },
+    {
+      "at": "10:25",
+      "what": "walked to the chicken coop"
+    },
+    {
+      "at": "10:25",
+      "what": "fed the chickens and stayed among them"
+    },
+    {
+      "at": "10:54",
+      "what": "walked to the ridge lookout"
+    },
+    {
+      "at": "10:54",
+      "what": "climbed to the ridge lookout"
+    },
+    {
+      "at": "11:49",
+      "what": "walked to the wooden house"
+    },
+    {
+      "at": "11:49",
+      "what": "napped in the shade"
+    },
+    {
+      "at": "12:34",
+      "what": "drank from the water jar"
+    },
+    {
+      "at": "12:41",
+      "what": "walked to the garden"
+    },
+    {
+      "at": "12:41",
+      "what": "ate fruit from the garden"
+    },
+    {
+      "at": "12:53",
+      "what": "walked to the fish pond"
+    },
+    {
+      "at": "12:53",
+      "what": "sat with the fish"
+    },
+    {
+      "at": "13:26",
+      "what": "walked to the tea terrace"
+    },
+    {
+      "at": "13:26",
+      "what": "made matcha on the tea terrace"
+    },
+    {
+      "at": "13:49",
+      "what": "walked to the chicken coop"
+    },
+    {
+      "at": "13:49",
+      "what": "fed the chickens and stayed among them"
+    },
+    {
+      "at": "14:14",
+      "what": "walked to the stream pool"
+    },
+    {
+      "at": "14:14",
+      "what": "soaked in the stream pool"
+    },
+    {
+      "at": "14:59",
+      "what": "walked to the wooden house"
+    },
+    {
+      "at": "14:59",
+      "what": "drank from the water jar"
+    },
+    {
+      "at": "15:04",
+      "what": "napped in the shade"
+    },
+    {
+      "at": "15:49",
+      "what": "cooked and ate a meal"
+    },
+    {
+      "at": "16:29",
+      "what": "drank from the water jar"
+    },
+    {
+      "at": "16:37",
+      "what": "walked to the chicken coop"
+    },
+    {
+      "at": "16:37",
+      "what": "fed the chickens and stayed among them"
+    },
+    {
+      "at": "16:58",
+      "what": "walked to the garden"
+    },
+    {
+      "at": "16:58",
+      "what": "worked in the garden"
+    },
+    {
+      "at": "18:02",
+      "what": "walked to the west terrace"
+    },
+    {
+      "at": "18:02",
+      "what": "sat on the west terrace for golden hour"
+    },
+    {
+      "at": "18:49",
+      "what": "walked to the wooden house"
+    },
+    {
+      "at": "18:49",
+      "what": "wrote in her diary"
+    },
+    {
+      "at": "19:19",
+      "what": "drank from the water jar"
+    },
+    {
+      "at": "19:24",
+      "what": "napped in the shade"
+    },
+    {
+      "at": "20:09",
+      "what": "cooked and ate a meal"
+    },
+    {
+      "at": "20:49",
+      "what": "napped in the shade"
+    }
+  ],
+  "thought": [
+    {
+      "at": "21:30",
+      "text": "Christmas was quiet here. Garden first, matcha, fish, chickens, then golden hour once on the west terrace. Fed and steady, a little lonely. That is the honest shape of the day.",
+      "restsOn": [
+        "06:32 worked in the garden",
+        "07:34 made matcha on the tea terrace",
+        "18:02 sat on the west terrace for golden hour"
+      ]
+    }
+  ],
+  "kept": [
+    "2026-12-25: golden hour on the west terrace at 18:02.",
+    "2026-12-25: cooked and ate 3 meals.",
+    "2026-12-25: Christmas was quiet here. Garden first, matcha, fish, chickens, then golden hour once on the west terrace. Fed and steady, a little lonely. That is the honest shape of the day."
+  ],
+  "endMood": {
+    "score": 65,
+    "word": "steady"
+  },
+  "checkIn": "evening check-in read by Mook on 2026-12-25 America/Chicago; morning and midday rehearsal check-ins slipped and were not faked."
+}
